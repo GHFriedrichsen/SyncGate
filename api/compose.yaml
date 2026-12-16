@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: 'postgres:17'
+    environment:
+      - 'POSTGRES_DB=syncgate'
+      - 'POSTGRES_USER=syncgate'
+      - 'POSTGRES_PASSWORD=syncgate'
+    ports:
+      - '5432'

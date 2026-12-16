@@ -1,0 +1,17 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Segredos (nunca vão para o git)
+.env
+.env.*
+!.env.example
+
+# Node (apps/)
+node_modules/
+dist/
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: syncgate-api
+  threads:
+    virtual:
+      enabled: true          # cada requisição roda numa thread virtual (Java 21+)
+  jpa:
+    open-in-view: false      # a conexão com o banco não fica aberta até a resposta sair
+    hibernate:
+      ddl-auto: validate     # quem cria e altera tabelas é o Flyway; o Hibernate só confere
+  mvc:
+    problemdetails:
+      enabled: true          # erros saem no formato padrão RFC 9457 (JSON com title, status, detail)
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health

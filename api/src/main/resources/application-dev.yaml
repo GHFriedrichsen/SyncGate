@@ -1,0 +1,14 @@
+# Perfil "dev": só na sua máquina. Ativado pelo mvnw spring-boot:run (ver pom.xml)
+# ou pela configuração de execução do IntelliJ (Active profiles: dev).
+
+spring:
+  security:
+    user:
+      # Usuário provisório para testar no Swagger com "Basic auth".
+      # Sai quando o login com JWT (RF01, RNF36) estiver pronto.
+      name: dev
+      password: dev
+
+logging:
+  level:
+    org.hibernate.SQL: debug   # mostra no console o SQL que o Hibernate gera
